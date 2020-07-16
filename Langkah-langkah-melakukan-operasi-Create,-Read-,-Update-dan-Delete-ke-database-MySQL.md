@@ -49,3 +49,39 @@ Sebelumnya kita sudah membuat login form menggunankan CodeIgneter 4 dan sekarang
 12. Redirect dari login ke user. mengganti 'login' dengan 'user'
 
  ![50](https://user-images.githubusercontent.com/62318770/87665551-f2d04000-c71b-11ea-9876-b0685c976bf5.JPG)
+
+Hasil
+1. Tampilan login
+
+
+
+2. Halaman user
+
+
+
+3. Delete
+
+
+
+Database
+
+
+
+4. Tambah data > save
+
+
+
+Database
+
+
+
+5. Edit data > save
+
+
+
+Database
+
+
+
+6. logout
+
