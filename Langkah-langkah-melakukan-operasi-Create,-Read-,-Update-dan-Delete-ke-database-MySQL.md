@@ -57,31 +57,29 @@ Hasil
 
 2. Halaman user
 
-
+![52](https://user-images.githubusercontent.com/62318770/87681275-5a45ba00-c733-11ea-89de-f6b5a4679960.JPG)
 
 3. Delete
 
-
-
-Database
-
-
+![53](https://user-images.githubusercontent.com/62318770/87681280-5c0f7d80-c733-11ea-8ac3-29f012b0afdc.JPG)
+![54](https://user-images.githubusercontent.com/62318770/87681282-5ca81400-c733-11ea-80d4-28eb6cd046f3.JPG)
+![55](https://user-images.githubusercontent.com/62318770/87681284-5d40aa80-c733-11ea-82fd-e531a7ed7349.JPG)
 
 4. Tambah data > save
 
-
-
-Database
-
-
+![59](https://user-images.githubusercontent.com/62318770/87681292-5fa30480-c733-11ea-8313-80d8e2678bc0.JPG)
+![60](https://user-images.githubusercontent.com/62318770/87681296-603b9b00-c733-11ea-8815-bac13c68a189.JPG)
+![61](https://user-images.githubusercontent.com/62318770/87681298-603b9b00-c733-11ea-84ea-6329edcf8af4.JPG)
 
 5. Edit data > save
 
-
-
-Database
-
-
+![56](https://user-images.githubusercontent.com/62318770/87681286-5d40aa80-c733-11ea-8810-3de7e43c8aff.JPG)
+![57](https://user-images.githubusercontent.com/62318770/87681287-5dd94100-c733-11ea-8ad3-b6b10d568c13.JPG)
+![58](https://user-images.githubusercontent.com/62318770/87681288-5e71d780-c733-11ea-81aa-9e0407fa1f3f.JPG)
 
 6. logout
 
+![62](https://user-images.githubusercontent.com/62318770/87681301-60d43180-c733-11ea-93eb-a3008b33015d.JPG)
+![63](https://user-images.githubusercontent.com/62318770/87681305-62055e80-c733-11ea-83e6-1261dfe09c6c.JPG)
+![64](https://user-images.githubusercontent.com/62318770/87681314-63368b80-c733-11ea-93d2-b4b74acd17a7.JPG)
+![65](https://user-images.githubusercontent.com/62318770/87681318-63cf2200-c733-11ea-9144-13bad899ac92.JPG)
