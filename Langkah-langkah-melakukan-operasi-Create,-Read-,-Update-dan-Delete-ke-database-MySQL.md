@@ -1,29 +1,29 @@
 Langkah-langkah melakukan operasi Create, Read , Update dan Delete ke database MySQL :
 Sebelumnya kita sudah membuat login form menggunankan CodeIgneter 4 dan sekarang melanjutkan untuk membuat operasi Create, Read , Update dan Delete ke database MySQL. 
 1. Membuat fungsi untuk menampilkan data pada M_user
-![33](https://user-images.githubusercontent.com/62318770/87665515-e9df6e80-c71b-11ea-8007-293466366d07.JPG)
+ ![33](https://user-images.githubusercontent.com/62318770/87665515-e9df6e80-c71b-11ea-8007-293466366d07.JPG)
 2. Membuat controller user
-![34](https://user-images.githubusercontent.com/62318770/87665521-eba93200-c71b-11ea-9d75-22d76fff896f.JPG)
+ ![34](https://user-images.githubusercontent.com/62318770/87665521-eba93200-c71b-11ea-9d75-22d76fff896f.JPG)
 3. Membuat halaman user view pada folder views. tambahkan kode berikut
-![35](https://user-images.githubusercontent.com/62318770/87665522-eba93200-c71b-11ea-9da9-4ddc0fe59e9d.JPG)
-![38](https://user-images.githubusercontent.com/62318770/87665524-ecda5f00-c71b-11ea-9c2f-ac758ee3608e.JPG)
+ ![35](https://user-images.githubusercontent.com/62318770/87665522-eba93200-c71b-11ea-9da9-4ddc0fe59e9d.JPG)
+ ![38](https://user-images.githubusercontent.com/62318770/87665524-ecda5f00-c71b-11ea-9c2f-ac758ee3608e.JPG)
 4. Membuat halamat tambah data pada folder views. tambahkan kode berikut
-![39](https://user-images.githubusercontent.com/62318770/87665526-ed72f580-c71b-11ea-9571-1432515c398d.JPG)
-![40](https://user-images.githubusercontent.com/62318770/87665528-ee0b8c00-c71b-11ea-9c07-8e18561534d0.JPG)
+ ![39](https://user-images.githubusercontent.com/62318770/87665526-ed72f580-c71b-11ea-9571-1432515c398d.JPG)
+ ![40](https://user-images.githubusercontent.com/62318770/87665528-ee0b8c00-c71b-11ea-9c07-8e18561534d0.JPG)
 5. Membuat halaman edit data pada folder views. tambahkan kode berikut
-![42](https://user-images.githubusercontent.com/62318770/87665534-eea42280-c71b-11ea-9f80-35810682e2c5.JPG)
-![43](https://user-images.githubusercontent.com/62318770/87665536-ef3cb900-c71b-11ea-8729-1126f89836dd.JPG)
+ ![42](https://user-images.githubusercontent.com/62318770/87665534-eea42280-c71b-11ea-9f80-35810682e2c5.JPG)
+ ![43](https://user-images.githubusercontent.com/62318770/87665536-ef3cb900-c71b-11ea-8729-1126f89836dd.JPG)
 6. Membuat fungsi untuk menambah data pada model. tambahkan data pada M_user untuk membuat fungsi menyimpan data.
-![44](https://user-images.githubusercontent.com/62318770/87665537-efd54f80-c71b-11ea-8f2c-5a1a0dd270c4.JPG)
+ ![44](https://user-images.githubusercontent.com/62318770/87665537-efd54f80-c71b-11ea-8f2c-5a1a0dd270c4.JPG)
 7. Membuat fungsi menghapus data pada model tambahkan data pada M_user untuk membuat fungsi menghapus data.
-![45](https://user-images.githubusercontent.com/62318770/87665538-f06de600-c71b-11ea-9fe8-620d4c642088.JPG)
+ ![45](https://user-images.githubusercontent.com/62318770/87665538-f06de600-c71b-11ea-9fe8-620d4c642088.JPG)
 8. Membuat fungsi untuk update data pada model tambahkan data pada M_user untuk membuat fungsi update data.
-![46](https://user-images.githubusercontent.com/62318770/87665541-f1067c80-c71b-11ea-9f95-cc2275ce6ef9.JPG)
+ ![46](https://user-images.githubusercontent.com/62318770/87665541-f1067c80-c71b-11ea-9f95-cc2275ce6ef9.JPG)
 9. Tambahkan fungsi tambah data di controller user sebagai berikut.
-![47](https://user-images.githubusercontent.com/62318770/87665542-f19f1300-c71b-11ea-8738-841088a61c83.JPG)
+ ![47](https://user-images.githubusercontent.com/62318770/87665542-f19f1300-c71b-11ea-8738-841088a61c83.JPG)
 10. Membuat fungsi delete. pada user.php di folder controller tambahkan data sebagai berikut
-![48](https://user-images.githubusercontent.com/62318770/87665545-f237a980-c71b-11ea-9b7c-5f5347f1ee16.JPG)
+ ![48](https://user-images.githubusercontent.com/62318770/87665545-f237a980-c71b-11ea-9b7c-5f5347f1ee16.JPG)
 11. Membuat fungsi edit dan update data pada user.php di folder controller tambahkan data sebagai berikut
-![49](https://user-images.githubusercontent.com/62318770/87665548-f237a980-c71b-11ea-9cbe-dc3ebfb6ed44.JPG)
+ ![49](https://user-images.githubusercontent.com/62318770/87665548-f237a980-c71b-11ea-9cbe-dc3ebfb6ed44.JPG)
 12. Redirect dari login ke user. mengganti 'login' dengan 'user'
-![50](https://user-images.githubusercontent.com/62318770/87665551-f2d04000-c71b-11ea-9876-b0685c976bf5.JPG)
+ ![50](https://user-images.githubusercontent.com/62318770/87665551-f2d04000-c71b-11ea-9876-b0685c976bf5.JPG)
